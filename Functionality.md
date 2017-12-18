@@ -1,4 +1,5 @@
 * Add a task
+
 A user is able to add a new task to the task list.
 
 * Complete a task
