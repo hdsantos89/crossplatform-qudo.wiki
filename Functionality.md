@@ -1,8 +1,8 @@
 * Add a task
-* * Wireframe
+  * Wireframe
 * Complete a task
-* * Wireframe
+  * Wireframe
 * De-complete a task
-* * Wireframe
+  * Wireframe
 * Delete a task
-* * Wireframe
+  * Wireframe
