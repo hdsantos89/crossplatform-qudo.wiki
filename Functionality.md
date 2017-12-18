@@ -1,5 +1,4 @@
 # Functionality
-***
 
 * Add a task
 * Complete a task
