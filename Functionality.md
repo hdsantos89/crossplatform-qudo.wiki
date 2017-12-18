@@ -1,12 +1,15 @@
-* Add a task
+1. **Add a task**
 
 A user is able to add a new task to the task list.
 
-* Complete a task
+2. **Complete a task**
+
 A user is able to mark a task as complete.
 
-* De-complete a task
+3. **De-complete a task**
+
 A user is able to unmark a task as not yet complete.
 
-* Delete a task
+4. **Delete a task**
+
 A user is able to delete a task.
