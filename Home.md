@@ -1,2 +1,2 @@
-# Welcome to the Qudo wiki!
+Welcome to the Qudo wiki!
 
