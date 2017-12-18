@@ -1,5 +1,5 @@
 ## Functionality
-We the application for providing the user the ability to **add**, **complete**, **de-complete** and **delete** tasks.
+We the application for providing the user the ability to **add**, **complete**, **de-complete** and **delete** tasks in a task list fashion.
 
 1. **Add a task**
 
