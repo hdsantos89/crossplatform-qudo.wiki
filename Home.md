@@ -5,7 +5,7 @@ This project was developed to fulfil the assignment of developing a 'to-do' appl
 ***
 
 ## [Functionality and Features](https://github.com/hdsantos89/crossplatform-qudo/wiki/Functionality-and-Features)
-We the application for providing the user the ability to **add**, **complete**, **de-complete** and **delete** tasks in a task list fashion.
+Qudo is an application providing the user the ability to **add**, **complete**, **de-complete** and **delete** tasks in a task list fashion.
 
 ## Features
 1. **Add a task**
@@ -32,13 +32,11 @@ A user is able to delete a task.
 
 ![Delete a task](https://raw.githubusercontent.com/hdsantos89/crossplatform-qudo/master/wiki/media/delete_task.gif)
 
-* [Wireframes](https://github.com/hdsantos89/crossplatform-qudo/wiki/Wireframes)
-
 
 *** 
 
 
-## Wireframes
+## [Wireframes](https://github.com/hdsantos89/crossplatform-qudo/wiki/Wireframes)
 
 1. **Home**
 
