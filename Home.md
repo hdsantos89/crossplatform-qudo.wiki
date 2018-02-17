@@ -2,6 +2,8 @@
 
 This project was developed to fulfil the assignment of developing a 'to-do' application for the class of 'Cross Platform Apps'.
 
+***
+
 * [Functionality and Features](https://github.com/hdsantos89/crossplatform-qudo/wiki/Functionality-and-Features)
 
 ## Functionality
@@ -33,3 +35,21 @@ A user is able to delete a task.
 ![Delete a task](https://raw.githubusercontent.com/hdsantos89/crossplatform-qudo/master/wiki/media/delete_task.gif)
 
 * [Wireframes](https://github.com/hdsantos89/crossplatform-qudo/wiki/Wireframes)
+
+
+*** 
+
+
+## Wireframes
+
+1. **Home**
+
+![Homepage](https://raw.githubusercontent.com/hdsantos89/crossplatform-qudo/master/wiki/media/home.png)
+
+2. **Add a task**
+
+![Add a task](https://raw.githubusercontent.com/hdsantos89/crossplatform-qudo/master/wiki/media/add_task.png)
+
+3. **Complete a task**
+
+![Complete a task](https://raw.githubusercontent.com/hdsantos89/crossplatform-qudo/master/wiki/media/complete_task.png)
